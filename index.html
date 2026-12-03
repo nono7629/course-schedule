@@ -339,6 +339,16 @@ h2 small{
   color:var(--red-strong);
   font-weight:700;
 }
+.old{
+  text-decoration:line-through;
+  text-decoration-thickness:2px;
+  color:var(--strike);
+  font-weight:500;
+}
+.t .old{
+  font-size:14px;
+  margin-left:8px;
+}
 
 .n{
   font-size:20px;
@@ -523,7 +533,7 @@ body.hide-done section.done{display:none}
   <div class="header-inner">
     <div class="title-row">
       <h1>課表（11/14 – 1/17）</h1>
-      <div class="upd">更新：2026/11/24 14:23</div>
+      <div class="upd">更新：2026/12/03 19:44</div>
     </div>
     <nav class="date-strip" id="date-strip" aria-label="快速跳轉日期"></nav>
   </div>
@@ -582,14 +592,16 @@ body.hide-done section.done{display:none}
   <section>
     <h2><span>12/05（六）</span><small>第 12 週</small></h2>
     <div class="c">
-      <div class="c-meta"><div class="t">08:30–12:00</div><div class="c-tags"><span class="tag r">2413</span></div></div>
+      <div class="c-meta"><div class="t r">09:30–12:00 <del class="old">08:30–12:00</del></div><div class="c-tags"><span class="tag r">2413</span><span class="tag r">改時間</span></div></div>
       <div class="n">危機管理特論</div>
       <div class="p">張馨云 老師</div>
+      <div class="note"><b>改時間：</b>老師改 <b>09:30</b> 上課，教室 <b>2413</b>（原 <del class="old">08:30–12:00</del>）</div>
     </div>
     <div class="c">
-      <div class="c-meta"><div class="t">13:30–21:30</div><div class="c-tags"><span class="tag b">2510</span></div></div>
+      <div class="c-meta"><div class="t">13:30–21:30</div><div class="c-tags"><span class="tag b">2510</span><span class="tag r">考試</span></div></div>
       <div class="n">統計學特論</div>
       <div class="p">林川雄 老師</div>
+      <div class="note"><b>考試：</b>下午這一堂改為考試。時間 <b>13:30–21:30</b>、教室 <b>2510</b> 維持原訂。</div>
     </div>
   </section>
 
